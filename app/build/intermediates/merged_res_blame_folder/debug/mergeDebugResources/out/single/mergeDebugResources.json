@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.gchaos.app-debug-39:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.gchaos.app-main-41:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.gchaos.app-debug-39:/xml_data_extraction_rules.xml.flat",
+        "source": "com.gchaos.app-main-41:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.gchaos.app-debug-39:/drawable-nodpi_jethalal_face.png.flat",
+        "source": "com.gchaos.app-main-41:/drawable-nodpi/jethalal_face.png"
+    },
+    {
+        "merged": "com.gchaos.app-debug-39:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.gchaos.app-main-41:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.gchaos.app-debug-39:/xml_backup_rules.xml.flat",
+        "source": "com.gchaos.app-main-41:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.gchaos.app-debug-39:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.gchaos.app-main-41:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.gchaos.app-debug-39:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.gchaos.app-main-41:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]

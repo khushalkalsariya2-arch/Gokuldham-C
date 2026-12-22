@@ -1,0 +1,8 @@
+com.gchaos.app-pngs-0 /Users/khushal/GChaos app/app/build/generated/res/pngs/debug
+com.gchaos.app-updated_navigation_xml-1 /Users/khushal/GChaos app/app/build/generated/updated_navigation_xml/debug
+com.gchaos.app-packageDebugResources-2 /Users/khushal/GChaos app/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.gchaos.app-packageDebugResources-3 /Users/khushal/GChaos app/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.gchaos.app-debug-4 /Users/khushal/GChaos app/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.gchaos.app-debug-5 /Users/khushal/GChaos app/app/src/debug/res
+com.gchaos.app-main-6 /Users/khushal/GChaos app/app/src/main/res
+gradleHome-0 /Users/khushal/.gradle
